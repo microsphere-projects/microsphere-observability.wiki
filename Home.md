@@ -1,1 +1,96 @@
-Welcome to the microsphere-observability wiki!
+# microsphere-observability - API Documentation
+
+Welcome to the **microsphere-observability** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
+
+## Project Information
+
+- **Current Version:** `0.2.0-SNAPSHOT`
+- **Java Compatibility:** Java 17, Java 21, Java 25
+- **License:** Apache License 2.0
+- **Repository:** [microsphere-projects/microsphere-observability](https://github.com/microsphere-projects/microsphere-observability)
+
+## Modules
+
+### microsphere-observability-logging
+
+**`io.microsphere.observability.logging.log4j2`**
+
+- 📦 [DynamicLayout](io-microsphere-observability-logging-log4j2-DynamicLayout) - Class - Since 1.0.0
+
+### microsphere-observability-logging-spring-boot
+
+**`io.microsphere.observability.logging.log4j2.spring.boot`**
+
+- 📦 [Log4j2KafkaAppenderProperties](io-microsphere-observability-logging-log4j2-spring-boot-Log4j2KafkaAppenderProperties) - Class - Since 1.0.0
+
+**`io.microsphere.observability.logging.log4j2.spring.boot.autoconfigure`**
+
+- 📦 [Log4j2AutoConfiguration](io-microsphere-observability-logging-log4j2-spring-boot-autoconfigure-Log4j2AutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.observability.logging.log4j2.spring.boot.condition`**
+
+- 🏷️ [ConditionalOnLog4j2Available](io-microsphere-observability-logging-log4j2-spring-boot-condition-ConditionalOnLog4j2Available) - Annotation - Since 1.0.0
+
+**`io.microsphere.observability.logging.log4j2.spring.boot.listener`**
+
+- 📦 [AddingInMemoryAppenderListener](io-microsphere-observability-logging-log4j2-spring-boot-listener-AddingInMemoryAppenderListener) - Class - Since 1.0.0
+- 📦 [RemovingInMemoryAppenderListener](io-microsphere-observability-logging-log4j2-spring-boot-listener-RemovingInMemoryAppenderListener) - Class - Since 1.0.0
+
+**`io.microsphere.observability.logging.spring.boot.autoconfigure`**
+
+- 📦 [ApplicationLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-ApplicationLoggingAutoConfiguration) - Class - Since 1.0.0
+- 📦 [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration) - Class - Since 1.0.0
+- 📦 [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration) - Class - Since 1.0.0
+
+### microsphere-observability-micrometer
+
+**`io.microsphere.metrics.micrometer.instrument.binder`**
+
+- 📦 [AbstractMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-AbstractMeterBinder) - Class
+
+**`io.microsphere.metrics.micrometer.instrument.binder.jdbc.p6spy`**
+
+- 📦 [MicrometerJdbcEventListener](io-microsphere-metrics-micrometer-instrument-binder-jdbc-p6spy-MicrometerJdbcEventListener) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.instrument.binder.jmx`**
+
+- 🔌 [MBeanAttributeMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-jmx-MBeanAttributeMeterBinder) - Interface - Since 1.0.0
+- 📦 [MBeanMetrics](io-microsphere-metrics-micrometer-instrument-binder-jmx-MBeanMetrics) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.instrument.binder.sentinel`**
+
+- 📦 [SentinelMetrics](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelMetrics) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.instrument.binder.system`**
+
+- 📦 [CGroupMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-CGroupMemoryMetrics) - Class
+- 📦 [NetworkStatisticsMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-NetworkStatisticsMetrics) - Class
+- 📦 [SystemMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-SystemMemoryMetrics) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.util`**
+
+- 📦 [MicrometerUtils](io-microsphere-metrics-micrometer-util-MicrometerUtils) - Class - Since 1.0.0
+
+### microsphere-observability-micrometer-spring-boot
+
+**`io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`**
+
+- 📦 [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**
+
+- 🏷️ [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled) - Annotation - Since 1.0.0
+
+## Quick Links
+
+- [Getting Started](https://github.com/microsphere-projects/microsphere-observability#getting-started)
+- [Building from Source](https://github.com/microsphere-projects/microsphere-observability#building-from-source)
+- [Contributing](https://github.com/microsphere-projects/microsphere-observability#contributing)
+- [JavaDoc](https://javadoc.io/doc/io.github.microsphere-projects)
+
+---
+
+*This wiki is auto-generated from the source code of [microsphere-observability](https://github.com/microsphere-projects/microsphere-observability). To update, trigger the `wiki-publish` workflow.*
