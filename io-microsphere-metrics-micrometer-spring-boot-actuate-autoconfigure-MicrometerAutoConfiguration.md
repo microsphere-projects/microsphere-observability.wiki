@@ -1,8 +1,8 @@
 # MicrometerAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-observability-micrometer-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-micrometer-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-micrometer-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java)
+> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-micrometer-spring-boot</artifactId>
+    <artifactId>microsphere-observability-metrics-spring-boot</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```

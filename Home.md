@@ -1,6 +1,6 @@
-# microsphere-observability - API Documentation
+# Microsphere Observability - API Documentation
 
-Welcome to the **microsphere-observability** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
+Welcome to the **Microsphere Observability** wiki! This documentation is auto-generated from the project source code and provides detailed information about each Java component.
 
 ## Project Information
 
@@ -42,6 +42,19 @@ Welcome to the **microsphere-observability** wiki! This documentation is auto-ge
 - 📦 [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration) - Class - Since 1.0.0
 - 📦 [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration) - Class - Since 1.0.0
 
+### microsphere-observability-metrics-spring-boot
+
+**`io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`**
+
+- 📦 [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**
+
+- 🏷️ [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled) - Annotation - Since 1.0.0
+
 ### microsphere-observability-micrometer
 
 **`io.microsphere.metrics.micrometer.instrument.binder`**
@@ -71,18 +84,11 @@ Welcome to the **microsphere-observability** wiki! This documentation is auto-ge
 
 - 📦 [MicrometerUtils](io-microsphere-metrics-micrometer-util-MicrometerUtils) - Class - Since 1.0.0
 
-### microsphere-observability-micrometer-spring-boot
+### microsphere-observability-prometheus-metrics
 
-**`io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`**
+**`io.microsphere.metrics.prometheus.client.sentinel`**
 
-- 📦 [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration) - Class - Since 1.0.0
-
-**`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**
-
-- 🏷️ [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup) - Annotation - Since 1.0.0
-- 🏷️ [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport) - Annotation - Since 1.0.0
-- 🏷️ [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway) - Annotation - Since 1.0.0
-- 🏷️ [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled) - Annotation - Since 1.0.0
+- 📦 [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector) - Class - Since 1.0.0
 
 ## Quick Links
 

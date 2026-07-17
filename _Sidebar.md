@@ -15,6 +15,14 @@
 - [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration)
 - [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration)
 
+**observability-metrics-spring-boot**
+
+- [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup)
+- [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport)
+- [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway)
+- [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled)
+- [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration)
+
 **observability-micrometer**
 
 - [AbstractMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-AbstractMeterBinder)
@@ -27,10 +35,6 @@
 - [SentinelMetrics](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelMetrics)
 - [SystemMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-SystemMemoryMetrics)
 
-**observability-micrometer-spring-boot**
+**observability-prometheus-metrics**
 
-- [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup)
-- [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport)
-- [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway)
-- [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled)
-- [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration)
+- [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector)
