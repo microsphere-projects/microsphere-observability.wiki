@@ -46,7 +46,11 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`**
 
-- 📦 [MicrometerAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-MicrometerAutoConfiguration) - Class - Since 1.0.0
+- 📦 [CGGroupMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-CGGroupMetricsAutoConfiguration) - Class - Since 1.0.0
+- 📦 [JvmMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-JvmMetricsAutoConfiguration) - Class
+- 📦 [KafkaMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-KafkaMetricsAutoConfiguration) - Class
+- 📦 [SentinelMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SentinelMetricsAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SystemMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SystemMetricsAutoConfiguration) - Class
 
 **`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**
 
@@ -80,6 +84,10 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 📦 [NetworkStatisticsMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-NetworkStatisticsMetrics) - Class
 - 📦 [SystemMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-SystemMemoryMetrics) - Class - Since 1.0.0
 
+**`io.microsphere.metrics.micrometer.instrument.binder.system.constants`**
+
+- 🔌 [CGroupConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-CGroupConstants) - Interface - Since 1.0.0
+
 **`io.microsphere.metrics.micrometer.util`**
 
 - 📦 [MicrometerUtils](io-microsphere-metrics-micrometer-util-MicrometerUtils) - Class - Since 1.0.0
@@ -89,6 +97,10 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 **`io.microsphere.metrics.prometheus.client.sentinel`**
 
 - 📦 [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.prometheus.constants`**
+
+- 🔌 [MetricsConstants](io-microsphere-metrics-prometheus-constants-MetricsConstants) - Interface - Since 1.0.0
 
 ## Quick Links
 

@@ -1,0 +1,65 @@
+# SystemMetricsAutoConfiguration
+
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`
+
+> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/SystemMetricsAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/SystemMetricsAutoConfiguration.java)
+
+## Overview
+
+`SystemMetricsAutoConfiguration` is a class in the `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` package of the `microsphere-observability-metrics-spring-boot` module.
+
+### Declaration
+
+```java
+public class SystemMetricsAutoConfiguration
+```
+
+## Version Information
+
+- **Introduced in:** `0.2.0-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.0-SNAPSHOT`
+
+## Version Compatibility
+
+This component is tested and compatible with the following Java versions:
+
+| Java Version | Status |
+|:---:|:---:|
+| Java 17 | ✅ Compatible |
+| Java 21 | ✅ Compatible |
+| Java 25 | ✅ Compatible |
+
+## Usage
+
+### Maven Dependency
+
+Add the following dependency to your `pom.xml`:
+
+```xml
+<dependency>
+    <groupId>io.github.microsphere-projects</groupId>
+    <artifactId>microsphere-observability-metrics-spring-boot</artifactId>
+    <version>${microsphere-observability.version}</version>
+</dependency>
+```
+
+> **Tip:** Use the BOM (`microsphere-observability-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-observability#getting-started) guide.
+
+### Import
+
+```java
+import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.SystemMetricsAutoConfiguration;
+```
+
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `networkStatisticsMetrics` |  |
+| `systemMemoryMetrics` |  |
+
+---
+
+*This documentation was auto-generated from the source code of [microsphere-observability](https://github.com/microsphere-projects/microsphere-observability).*

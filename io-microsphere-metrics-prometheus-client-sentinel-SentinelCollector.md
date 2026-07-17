@@ -59,7 +59,7 @@ import io.microsphere.metrics.prometheus.client.sentinel.SentinelCollector;
 
 | Method | Description |
 |--------|-------------|
-| `commonLabel` | The prefix : "sentinel_" |
+| `commonLabel` | The interval time of metrics collection in milliseconds. |
 | `collect` |  |
 
 ### Method Details
@@ -70,36 +70,6 @@ import io.microsphere.metrics.prometheus.client.sentinel.SentinelCollector;
 public SentinelCollector commonLabel(String labelName, String labelValue)
 ```
 
-The prefix : "sentinel_"
-/
-public static final String PREFIX = "sentinel_";
-
-/**
-The Label name of the metrics origin : "origin"
-/
-public static final String ORIGIN_LABEL_NAME = "origin";
-
-/**
-The Label name for Sentinel Resource
-/
-public static final String RESOURCE_LABEL_NAME = PREFIX + "resource";
-
-/**
-The Label name for Sentinel Context
-/
-public static final String CONTEXT_LABEL_NAME = PREFIX + "context";
-
-/**
-The Label name for Sentinel Resource Type
-/
-public static final String TYPE_LABEL_NAME = PREFIX + "resource_type";
-
-/**
-The Label name for Sentinel Version
-/
-public static final String VERSION_LABEL_NAME = PREFIX + "version";
-
-/**
 The interval time of metrics collection in milliseconds.
 /
 private final long interval;
@@ -108,7 +78,7 @@ private final List commonLabelNames;
 
 private final List commonLabelValues;
 
-private final ConcurrentMap resourceToContextMapping = new ConcurrentHashMap<>();
+private final ConcurrentMap resourceToContextMapping = newConcurrentHashMap(256);
 
 private volatile MetricSearcher metricSearcher;
 

@@ -1,24 +1,22 @@
-# MicrometerAutoConfiguration
+# KafkaMetricsAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`
 
-> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/MicrometerAutoConfiguration.java)
+> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/KafkaMetricsAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/KafkaMetricsAutoConfiguration.java)
 
 ## Overview
 
-Micrometer(Metrics) Auto-Configuration for Actuator
+`KafkaMetricsAutoConfiguration` is a class in the `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` package of the `microsphere-observability-metrics-spring-boot` module.
 
 ### Declaration
 
 ```java
-public class MicrometerAutoConfiguration
+public class KafkaMetricsAutoConfiguration
 ```
-
-**Author:** Mercy
 
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.0-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.0-SNAPSHOT`
 
 ## Version Compatibility
@@ -50,7 +48,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.MicrometerAutoConfiguration;
+import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.KafkaMetricsAutoConfiguration;
 ```
 
 ## API Reference
@@ -59,19 +57,7 @@ import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.Micro
 
 | Method | Description |
 |--------|-------------|
-| `networkStatisticsMetrics` |  |
-| `systemMemoryMetrics` |  |
-| `cGroupMemoryMetrics` |  |
-| `jvmCompilationMetrics` |  |
-| `jvmInfoMetrics` |  |
-| `registerExecutorServiceMetrics` |  |
-| `sentinelCollector` |  |
-| `sentinelMetrics` |  |
 | `applicationReadyEventApplicationListener` |  |
-
-## See Also
-
-- `MeterRegistry`
 
 ---
 
