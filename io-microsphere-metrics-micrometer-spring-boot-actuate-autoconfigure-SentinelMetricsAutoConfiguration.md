@@ -1,12 +1,12 @@
 # SentinelMetricsAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`
 
 > **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/SentinelMetricsAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/SentinelMetricsAutoConfiguration.java)
 
 ## Overview
 
-The Auto-Configuration class for Alibaba Sentinel Metrics
+`SentinelMetricsAutoConfiguration` is a class in the `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` package of the `microsphere-observability-metrics-spring-boot` module.
 
 ### Declaration
 
@@ -14,11 +14,9 @@ The Auto-Configuration class for Alibaba Sentinel Metrics
 public class SentinelMetricsAutoConfiguration
 ```
 
-**Author:** Mercy
-
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.0-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.0-SNAPSHOT`
 
 ## Version Compatibility

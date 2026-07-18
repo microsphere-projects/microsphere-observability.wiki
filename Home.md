@@ -46,10 +46,10 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`**
 
-- 📦 [CGGroupMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-CGGroupMetricsAutoConfiguration) - Class - Since 1.0.0
+- 📦 [CGGroupMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-CGGroupMetricsAutoConfiguration) - Class
 - 📦 [JvmMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-JvmMetricsAutoConfiguration) - Class
 - 📦 [KafkaMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-KafkaMetricsAutoConfiguration) - Class
-- 📦 [SentinelMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SentinelMetricsAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SentinelMetricsAutoConfiguration) - Class
 - 📦 [SystemMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SystemMetricsAutoConfiguration) - Class
 
 **`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**

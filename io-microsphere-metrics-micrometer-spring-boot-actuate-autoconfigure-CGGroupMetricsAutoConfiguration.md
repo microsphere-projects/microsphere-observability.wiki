@@ -1,12 +1,12 @@
 # CGGroupMetricsAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure`
 
 > **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/CGGroupMetricsAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/autoconfigure/CGGroupMetricsAutoConfiguration.java)
 
 ## Overview
 
-The Auto-Configuration class for CGroup Metrics
+`CGGroupMetricsAutoConfiguration` is a class in the `io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure` package of the `microsphere-observability-metrics-spring-boot` module.
 
 ### Declaration
 
@@ -14,11 +14,9 @@ The Auto-Configuration class for CGroup Metrics
 public class CGGroupMetricsAutoConfiguration
 ```
 
-**Author:** Mercy
-
 ## Version Information
 
-- **Introduced in:** `1.0.0`
+- **Introduced in:** `0.2.0-SNAPSHOT` (current)
 - **Current Project Version:** `0.2.0-SNAPSHOT`
 
 ## Version Compatibility
@@ -60,11 +58,6 @@ import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.CGGro
 | Method | Description |
 |--------|-------------|
 | `cGroupMemoryMetrics` |  |
-
-## See Also
-
-- `SystemMetricsAutoConfiguration`
-- `CGroupMemoryMetrics`
 
 ---
 
