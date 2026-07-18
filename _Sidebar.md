@@ -18,7 +18,7 @@
 **observability-metrics-spring-boot**
 
 - [CGGroupMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-CGGroupMetricsAutoConfiguration)
-- [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup)
+- [ConditionalOnCGroupAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroupAvailable)
 - [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport)
 - [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway)
 - [ConditionalOnMicrometerAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerAvailable)

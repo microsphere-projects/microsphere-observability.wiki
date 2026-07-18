@@ -1,17 +1,19 @@
-# ConditionalOnCGroup
+# ConditionalOnCGroupAvailable
 
 **Type:** `Annotation` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnCGroup.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnCGroup.java)
+> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnCGroupAvailable.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnCGroupAvailable.java)
 
 ## Overview
 
-The Spring Boot `Conditional` annotation for the "cgroup" Subsystem `Condition`
+The Spring Boot `Conditional` annotation for the "cgroup" Subsystem availability,
+which is based on the existence of the CGroup Directory System Property :
+"${cgroup.dir:file:///sys/fs/cgroup/}"
 
 ### Declaration
 
 ```java
-public @interface ConditionalOnCGroup
+public @interface ConditionalOnCGroupAvailable
 ```
 
 **Author:** Mercy
@@ -50,7 +52,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.micrometer.spring.boot.actuate.condition.ConditionalOnCGroup;
+import io.microsphere.metrics.micrometer.spring.boot.actuate.condition.ConditionalOnCGroupAvailable;
 ```
 
 ---

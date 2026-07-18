@@ -54,7 +54,7 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.micrometer.spring.boot.actuate.condition`**
 
-- 🏷️ [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnCGroupAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroupAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnMicrometerAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerAvailable) - Annotation - Since 1.0.0
