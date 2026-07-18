@@ -64,6 +64,7 @@ import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.CGGro
 ## See Also
 
 - `SystemMetricsAutoConfiguration`
+- `CGroupMemoryMetrics`
 
 ---
 
