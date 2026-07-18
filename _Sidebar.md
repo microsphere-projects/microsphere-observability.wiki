@@ -21,6 +21,7 @@
 - [ConditionalOnCGroup](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnCGroup)
 - [ConditionalOnEnabledPrometheusMetricsExport](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusMetricsExport)
 - [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway)
+- [ConditionalOnMicrometerAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerAvailable)
 - [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled)
 - [JvmMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-JvmMetricsAutoConfiguration)
 - [KafkaMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-KafkaMetricsAutoConfiguration)
