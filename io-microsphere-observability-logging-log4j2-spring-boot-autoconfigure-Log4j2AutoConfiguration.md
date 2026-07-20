@@ -60,7 +60,7 @@ import io.microsphere.observability.logging.log4j2.spring.boot.autoconfigure.Log
 | Method | Description |
 |--------|-------------|
 | `kafkaAppender` |  |
-| `onApplicationEvent` |  |
+| `onApplicationStartedEvent` |  |
 
 ## See Also
 
