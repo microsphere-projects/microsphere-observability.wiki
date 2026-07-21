@@ -23,24 +23,26 @@
 - [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway)
 - [ConditionalOnMicrometerAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerAvailable)
 - [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled)
+- [ConditionalOnPlatformMXBeanAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnPlatformMXBeanAvailable)
 - [JvmMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-JvmMetricsAutoConfiguration)
 - [KafkaMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-KafkaMetricsAutoConfiguration)
+- [PlatformMXBeanCondition](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-PlatformMXBeanCondition)
 - [SentinelMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SentinelMetricsAutoConfiguration)
 - [SystemMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-boot-actuate-autoconfigure-SystemMetricsAutoConfiguration)
 
 **observability-micrometer**
 
 - [AbstractMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-AbstractMeterBinder)
-- [CGroupConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-CGroupConstants)
 - [CGroupMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-CGroupMemoryMetrics)
-- [CGroupUtils](io-microsphere-metrics-micrometer-instrument-binder-system-util-CGroupUtils)
 - [MBeanAttributeMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-jmx-MBeanAttributeMeterBinder)
 - [MBeanMetrics](io-microsphere-metrics-micrometer-instrument-binder-jmx-MBeanMetrics)
 - [MicrometerJdbcEventListener](io-microsphere-metrics-micrometer-instrument-binder-jdbc-p6spy-MicrometerJdbcEventListener)
 - [MicrometerUtils](io-microsphere-metrics-micrometer-util-MicrometerUtils)
 - [NetworkStatisticsMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-NetworkStatisticsMetrics)
 - [SentinelMetrics](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelMetrics)
+- [SystemConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-SystemConstants)
 - [SystemMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-SystemMemoryMetrics)
+- [SystemUtils](io-microsphere-metrics-micrometer-instrument-binder-system-util-SystemUtils)
 
 **observability-prometheus-metrics**
 

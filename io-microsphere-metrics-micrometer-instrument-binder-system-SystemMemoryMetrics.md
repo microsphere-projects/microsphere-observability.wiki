@@ -53,6 +53,14 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.metrics.micrometer.instrument.binder.system.SystemMemoryMetrics;
 ```
 
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `isSupported` |  |
+
 ---
 
 *This documentation was auto-generated from the source code of [microsphere-observability](https://github.com/microsphere-projects/microsphere-observability).*

@@ -1,17 +1,17 @@
-# CGroupConstants
+# ConditionalOnPlatformMXBeanAvailable
 
-**Type:** `Interface` | **Module:** `microsphere-observability-micrometer` | **Package:** `io.microsphere.metrics.micrometer.instrument.binder.system.constants` | **Since:** `1.0.0`
+**Type:** `Annotation` | **Module:** `microsphere-observability-metrics-spring-boot` | **Package:** `io.microsphere.metrics.micrometer.spring.boot.actuate.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/constants/CGroupConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/constants/CGroupConstants.java)
+> **Source:** [`microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnPlatformMXBeanAvailable.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-spring-boot/src/main/java/io/microsphere/metrics/micrometer/spring/boot/actuate/condition/ConditionalOnPlatformMXBeanAvailable.java)
 
 ## Overview
 
-The Constants of CGroup
+Spring Boot Condition for JMX PlatformMXBean available
 
 ### Declaration
 
 ```java
-public interface CGroupConstants
+public @interface ConditionalOnPlatformMXBeanAvailable
 ```
 
 **Author:** Mercy
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-micrometer</artifactId>
+    <artifactId>microsphere-observability-metrics-spring-boot</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
@@ -50,12 +50,12 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.micrometer.instrument.binder.system.constants.CGroupConstants;
+import io.microsphere.metrics.micrometer.spring.boot.actuate.condition.ConditionalOnPlatformMXBeanAvailable;
 ```
 
 ## See Also
 
-- `<a href="https://www.kernel.org/doc/Documentation/cgroup-v1/">https://www.kernel.org/doc/Documentation/cgroup-v1/</a>`
+- `PlatformMXBeanCondition`
 
 ---
 

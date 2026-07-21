@@ -1,17 +1,17 @@
-# CGroupUtils
+# SystemUtils
 
 **Type:** `Class` | **Module:** `microsphere-observability-micrometer` | **Package:** `io.microsphere.metrics.micrometer.instrument.binder.system.util` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/util/CGroupUtils.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/util/CGroupUtils.java)
+> **Source:** [`microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/util/SystemUtils.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/system/util/SystemUtils.java)
 
 ## Overview
 
-The Utilities of CGroup
+The Utilities of System
 
 ### Declaration
 
 ```java
-public abstract class CGroupUtils
+public abstract class SystemUtils
 ```
 
 **Author:** Mercy
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.micrometer.instrument.binder.system.util.CGroupUtils;
+import io.microsphere.metrics.micrometer.instrument.binder.system.util.SystemUtils;
 ```
 
 ## API Reference
@@ -60,10 +60,22 @@ import io.microsphere.metrics.micrometer.instrument.binder.system.util.CGroupUti
 | Method | Description |
 |--------|-------------|
 | `getCGroupDirectoryPath` | Get the CGroup Directory Path |
+| `getNetworkStatsFilePath` | Get the Network Stats File Path |
+| `getMetricsCollectionInterval` | Get the Metrics Collection Interval(unit : millisecond) |
+
+### Method Details
+
+#### `getMetricsCollectionInterval`
+
+```java
+public static long getMetricsCollectionInterval()
+```
+
+Get the Metrics Collection Interval(unit : millisecond)
 
 ## See Also
 
-- `CGroupConstants`
+- `SystemConstants`
 
 ---
 

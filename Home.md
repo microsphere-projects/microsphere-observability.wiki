@@ -59,6 +59,8 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 🏷️ [ConditionalOnEnabledPrometheusPushGateway](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnEnabledPrometheusPushGateway) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnMicrometerAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnMicrometerEnabled](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnMicrometerEnabled) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnPlatformMXBeanAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnPlatformMXBeanAvailable) - Annotation - Since 1.0.0
+- 📦 [PlatformMXBeanCondition](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-PlatformMXBeanCondition) - Class - Since 1.0.0
 
 ### microsphere-observability-micrometer
 
@@ -87,11 +89,11 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.micrometer.instrument.binder.system.constants`**
 
-- 🔌 [CGroupConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-CGroupConstants) - Interface - Since 1.0.0
+- 🔌 [SystemConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-SystemConstants) - Interface - Since 1.0.0
 
 **`io.microsphere.metrics.micrometer.instrument.binder.system.util`**
 
-- 📦 [CGroupUtils](io-microsphere-metrics-micrometer-instrument-binder-system-util-CGroupUtils) - Class - Since 1.0.0
+- 📦 [SystemUtils](io-microsphere-metrics-micrometer-instrument-binder-system-util-SystemUtils) - Class - Since 1.0.0
 
 **`io.microsphere.metrics.micrometer.util`**
 
