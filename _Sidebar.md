@@ -18,7 +18,6 @@
 **observability-metrics-alibaba-sentinel**
 
 - [SentinelMetricsConstants](io-microsphere-metrics-alibaba-sentinel-constants-SentinelMetricsConstants)
-- [SentinelNodeEventPublisher](io-microsphere-metrics-alibaba-sentinel-SentinelNodeEventPublisher)
 
 **observability-metrics-micrometer**
 

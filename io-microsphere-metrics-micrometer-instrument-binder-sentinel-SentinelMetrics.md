@@ -11,7 +11,7 @@ Sentinel Metrics
 ### Declaration
 
 ```java
-public class SentinelMetrics extends AbstractMeterBinder implements Runnable, ProcessorSlotEntryCallback<DefaultNode>
+public class SentinelMetrics extends AbstractMeterBinder implements ClusterNodeAddedEventListener
 ```
 
 **Author:** Mercy
@@ -59,9 +59,7 @@ import io.microsphere.metrics.micrometer.instrument.binder.sentinel.SentinelMetr
 
 | Method | Description |
 |--------|-------------|
-| `onPass` |  |
-| `onBlocked` |  |
-| `run` |  |
+| `onEvent` |  |
 
 ## See Also
 

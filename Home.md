@@ -44,10 +44,6 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 ### microsphere-observability-metrics-alibaba-sentinel
 
-**`io.microsphere.metrics.alibaba.sentinel`**
-
-- 📦 [SentinelNodeEventPublisher](io-microsphere-metrics-alibaba-sentinel-SentinelNodeEventPublisher) - Class - Since 1.0.0
-
 **`io.microsphere.metrics.alibaba.sentinel.constants`**
 
 - 🔌 [SentinelMetricsConstants](io-microsphere-metrics-alibaba-sentinel-constants-SentinelMetricsConstants) - Interface - Since 1.0.0
