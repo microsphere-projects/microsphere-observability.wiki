@@ -1,8 +1,8 @@
 # SentinelMetrics
 
-**Type:** `Class` | **Module:** `microsphere-observability-micrometer` | **Package:** `io.microsphere.metrics.micrometer.instrument.binder.sentinel` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-micrometer` | **Package:** `io.microsphere.metrics.micrometer.instrument.binder.sentinel` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/sentinel/SentinelMetrics.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/sentinel/SentinelMetrics.java)
+> **Source:** [`microsphere-observability-metrics-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/sentinel/SentinelMetrics.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-micrometer/src/main/java/io/microsphere/metrics/micrometer/instrument/binder/sentinel/SentinelMetrics.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-micrometer</artifactId>
+    <artifactId>microsphere-observability-metrics-micrometer</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```

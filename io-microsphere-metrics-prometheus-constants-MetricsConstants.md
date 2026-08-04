@@ -1,8 +1,8 @@
 # MetricsConstants
 
-**Type:** `Interface` | **Module:** `microsphere-observability-prometheus-metrics` | **Package:** `io.microsphere.metrics.prometheus.constants` | **Since:** `1.0.0`
+**Type:** `Interface` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.constants` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-prometheus-metrics/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-prometheus-metrics/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java)
+> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-prometheus-metrics</artifactId>
+    <artifactId>microsphere-observability-metrics-prometheus</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
