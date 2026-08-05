@@ -91,6 +91,7 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 **`io.microsphere.metrics.prometheus.client.sentinel`**
 
 - 📦 [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector) - Class - Since 1.0.0
+- 📦 [SentinelMetricsRepositoryInitFunc](io-microsphere-metrics-prometheus-client-sentinel-SentinelMetricsRepositoryInitFunc) - Class - Since 1.0.0
 
 **`io.microsphere.metrics.prometheus.constants`**
 

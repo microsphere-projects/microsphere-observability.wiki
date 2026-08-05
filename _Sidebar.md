@@ -38,6 +38,7 @@
 
 - [MetricsConstants](io-microsphere-metrics-prometheus-constants-MetricsConstants)
 - [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector)
+- [SentinelMetricsRepositoryInitFunc](io-microsphere-metrics-prometheus-client-sentinel-SentinelMetricsRepositoryInitFunc)
 
 **observability-metrics-spring-boot**
 
