@@ -66,6 +66,7 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 **`io.microsphere.metrics.micrometer.instrument.binder.sentinel`**
 
 - 📦 [SentinelMetrics](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelMetrics) - Class - Since 1.0.0
+- 📦 [SentinelNodeEventPublisherInitFunc](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelNodeEventPublisherInitFunc) - Class - Since 1.0.0
 
 **`io.microsphere.metrics.micrometer.instrument.binder.system`**
 
