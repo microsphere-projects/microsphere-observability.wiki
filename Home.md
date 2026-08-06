@@ -42,12 +42,6 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 📦 [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration) - Class - Since 1.0.0
 - 📦 [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration) - Class - Since 1.0.0
 
-### microsphere-observability-metrics-alibaba-sentinel
-
-**`io.microsphere.metrics.alibaba.sentinel.constants`**
-
-- 🔌 [SentinelMetricsConstants](io-microsphere-metrics-alibaba-sentinel-constants-SentinelMetricsConstants) - Interface - Since 1.0.0
-
 ### microsphere-observability-metrics-micrometer
 
 **`io.microsphere.metrics.micrometer.instrument.binder`**

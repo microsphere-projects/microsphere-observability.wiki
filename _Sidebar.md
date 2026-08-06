@@ -15,10 +15,6 @@
 - [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration)
 - [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration)
 
-**observability-metrics-alibaba-sentinel**
-
-- [SentinelMetricsConstants](io-microsphere-metrics-alibaba-sentinel-constants-SentinelMetricsConstants)
-
 **observability-metrics-micrometer**
 
 - [AbstractMeterBinder](io-microsphere-metrics-micrometer-instrument-binder-AbstractMeterBinder)
