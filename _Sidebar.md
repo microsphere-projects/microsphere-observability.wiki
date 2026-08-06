@@ -29,7 +29,6 @@
 - [MicrometerUtils](io-microsphere-metrics-micrometer-util-MicrometerUtils)
 - [NetworkStatisticsMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-NetworkStatisticsMetrics)
 - [SentinelMetrics](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelMetrics)
-- [SentinelNodeEventPublisherInitFunc](io-microsphere-metrics-micrometer-instrument-binder-sentinel-SentinelNodeEventPublisherInitFunc)
 - [SystemConstants](io-microsphere-metrics-micrometer-instrument-binder-system-constants-SystemConstants)
 - [SystemMemoryMetrics](io-microsphere-metrics-micrometer-instrument-binder-system-SystemMemoryMetrics)
 - [SystemUtils](io-microsphere-metrics-micrometer-instrument-binder-system-util-SystemUtils)
@@ -38,7 +37,6 @@
 
 - [MetricsConstants](io-microsphere-metrics-prometheus-constants-MetricsConstants)
 - [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector)
-- [SentinelMetricsRepositoryInitFunc](io-microsphere-metrics-prometheus-client-sentinel-SentinelMetricsRepositoryInitFunc)
 
 **observability-metrics-spring-boot**
 
