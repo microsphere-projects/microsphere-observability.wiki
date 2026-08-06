@@ -11,7 +11,7 @@ Prometheus `Collector` based on Sentinel Metrics
 ### Declaration
 
 ```java
-public class SentinelCollector extends Collector implements ProcessorSlotEntryCallback<DefaultNode>
+public class SentinelCollector extends Collector
 ```
 
 **Author:** Mercy
@@ -60,7 +60,6 @@ import io.microsphere.metrics.prometheus.client.sentinel.SentinelCollector;
 | Method | Description |
 |--------|-------------|
 | `commonLabel` | The interval time of metrics collection in milliseconds. |
-| `collect` |  |
 
 ### Method Details
 
@@ -77,10 +76,6 @@ private final long interval;
 private final List commonLabelNames;
 
 private final List commonLabelValues;
-
-private final ConcurrentMap resourceToContextMapping = newConcurrentHashMap(256);
-
-private volatile MetricSearcher metricSearcher;
 
 public SentinelCollector(long interval) {
 this(interval, emptyMap());
