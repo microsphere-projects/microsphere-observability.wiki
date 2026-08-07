@@ -81,13 +81,21 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 ### microsphere-observability-metrics-prometheus
 
-**`io.microsphere.metrics.prometheus.client.sentinel`**
+**`io.microsphere.metrics.prometheus.sentinel`**
 
-- 📦 [SentinelCollector](io-microsphere-metrics-prometheus-client-sentinel-SentinelCollector) - Class - Since 1.0.0
+- 📦 [SentinelMultiCollector](io-microsphere-metrics-prometheus-sentinel-SentinelMultiCollector) - Class - Since 1.0.0
 
-**`io.microsphere.metrics.prometheus.constants`**
+**`io.microsphere.metrics.prometheus.sentinel.client`**
 
-- 🔌 [MetricsConstants](io-microsphere-metrics-prometheus-constants-MetricsConstants) - Interface - Since 1.0.0
+- 📦 [SentinelCollector](io-microsphere-metrics-prometheus-sentinel-client-SentinelCollector) - Class - Since 1.0.0
+
+**`io.microsphere.metrics.prometheus.sentinel.constants`**
+
+- 🔌 [MetricsConstants](io-microsphere-metrics-prometheus-sentinel-constants-MetricsConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.metrics.prometheus.sentinel.util`**
+
+- 📦 [LabelAssembler](io-microsphere-metrics-prometheus-sentinel-util-LabelAssembler) - Class - Since 1.0.0
 
 ### microsphere-observability-metrics-spring-boot
 

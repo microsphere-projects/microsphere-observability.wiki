@@ -1,17 +1,17 @@
-# MetricsConstants
+# SentinelMultiCollector
 
-**Type:** `Interface` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.constants` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/constants/MetricsConstants.java)
+> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/SentinelMultiCollector.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/SentinelMultiCollector.java)
 
 ## Overview
 
-The constants for Metrics
+Prometheus `MultiCollector` based on ALibaba Sentinel Metrics
 
 ### Declaration
 
 ```java
-public interface MetricsConstants
+public class SentinelMultiCollector implements MultiCollector
 ```
 
 **Author:** Mercy
@@ -50,12 +50,22 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.constants.MetricsConstants;
+import io.microsphere.metrics.prometheus.sentinel.SentinelMultiCollector;
 ```
+
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `collect` |  |
+| `getMetricFamilyDescriptors` |  |
 
 ## See Also
 
-- `DefaultNode`
+- `MultiCollector`
+- `io.microsphere.metrics.micrometer.instrument.binder.sentinel.SentinelMetrics`
 
 ---
 
