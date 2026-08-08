@@ -60,6 +60,7 @@ import io.microsphere.metrics.prometheus.sentinel.SentinelMultiCollector;
 | Method | Description |
 |--------|-------------|
 | `collect` |  |
+| `toLabels` |  |
 | `getMetricFamilyDescriptors` |  |
 
 ## See Also

@@ -83,6 +83,8 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.prometheus.sentinel`**
 
+- 📦 [MetricFamily](io-microsphere-metrics-prometheus-sentinel-MetricFamily) - Class - Since 1.0.0
+- 🔢 [MetricType](io-microsphere-metrics-prometheus-sentinel-MetricType) - Enum - Since 1.0.0
 - 📦 [SentinelMultiCollector](io-microsphere-metrics-prometheus-sentinel-SentinelMultiCollector) - Class - Since 1.0.0
 
 **`io.microsphere.metrics.prometheus.sentinel.client`**
@@ -95,7 +97,7 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.prometheus.sentinel.util`**
 
-- 📦 [LabelAssembler](io-microsphere-metrics-prometheus-sentinel-util-LabelAssembler) - Class - Since 1.0.0
+- 📦 [SentinelMetricUtitls](io-microsphere-metrics-prometheus-sentinel-util-SentinelMetricUtitls) - Class - Since 1.0.0
 
 ### microsphere-observability-metrics-spring-boot
 

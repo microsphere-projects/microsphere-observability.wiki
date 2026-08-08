@@ -1,17 +1,17 @@
-# LabelAssembler
+# MetricFamily
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel.util` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/util/LabelAssembler.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/util/LabelAssembler.java)
+> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricFamily.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricFamily.java)
 
 ## Overview
 
-The Assembler of the Prometheus Metrics Labels
+The model of Metric Family
 
 ### Declaration
 
 ```java
-public class LabelAssembler
+public class MetricFamily
 ```
 
 **Author:** Mercy
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.sentinel.util.LabelAssembler;
+import io.microsphere.metrics.prometheus.sentinel.MetricFamily;
 ```
 
 ## API Reference
@@ -59,12 +59,23 @@ import io.microsphere.metrics.prometheus.sentinel.util.LabelAssembler;
 
 | Method | Description |
 |--------|-------------|
-| `commonLabel` | Configure the common label |
+| `getName` |  |
+| `getUnit` |  |
+| `getType` |  |
+| `getHelp` |  |
+| `getLabelNames` |  |
+| `builder` |  |
+| `name` |  |
+| `unit` |  |
+| `type` |  |
+| `help` |  |
+| `labelNames` |  |
+| `build` |  |
 
 ## See Also
 
-- `MetricFamilyDescriptor`
-- `Sample`
+- `io.prometheus.metrics.model.snapshots.MetricFamilyDescriptor`
+- `io.prometheus.client.Collector.MetricFamilySamples`
 
 ---
 

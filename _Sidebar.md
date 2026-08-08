@@ -31,9 +31,11 @@
 
 **observability-metrics-prometheus**
 
-- [LabelAssembler](io-microsphere-metrics-prometheus-sentinel-util-LabelAssembler)
+- [MetricFamily](io-microsphere-metrics-prometheus-sentinel-MetricFamily)
+- [MetricType](io-microsphere-metrics-prometheus-sentinel-MetricType)
 - [MetricsConstants](io-microsphere-metrics-prometheus-sentinel-constants-MetricsConstants)
 - [SentinelCollector](io-microsphere-metrics-prometheus-sentinel-client-SentinelCollector)
+- [SentinelMetricUtitls](io-microsphere-metrics-prometheus-sentinel-util-SentinelMetricUtitls)
 - [SentinelMultiCollector](io-microsphere-metrics-prometheus-sentinel-SentinelMultiCollector)
 
 **observability-metrics-spring-boot**

@@ -59,33 +59,7 @@ import io.microsphere.metrics.prometheus.sentinel.client.SentinelCollector;
 
 | Method | Description |
 |--------|-------------|
-| `commonLabel` | The interval time of metrics collection in milliseconds. |
-
-### Method Details
-
-#### `commonLabel`
-
-```java
-public SentinelCollector commonLabel(String labelName, String labelValue)
-```
-
-The interval time of metrics collection in milliseconds.
-/
-private final long interval;
-
-private final List commonLabelNames;
-
-private final List commonLabelValues;
-
-public SentinelCollector(long interval) {
-this(interval, emptyMap());
-}
-
-public SentinelCollector(long interval, Map commonLabels) {
-this.interval = interval;
-this.commonLabelNames = initCommonLabelNames(commonLabels);
-this.commonLabelValues = initCommonLabelValues(commonLabels);
-}
+| `collect` |  |
 
 ## See Also
 
