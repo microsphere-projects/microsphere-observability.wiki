@@ -57,7 +57,7 @@ import io.microsphere.metrics.micrometer.spring.boot.actuate.autoconfigure.Senti
 
 | Method | Description |
 |--------|-------------|
-| `sentinelCollector` |  |
+| `sentinelMultiCollector` |  |
 | `sentinelMetrics` |  |
 
 ---
