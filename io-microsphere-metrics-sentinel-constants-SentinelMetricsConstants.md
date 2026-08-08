@@ -1,17 +1,17 @@
-# MetricType
+# SentinelMetricsConstants
 
-**Type:** `Enum` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel` | **Since:** `1.0.0`
+**Type:** `Interface` | **Module:** `microsphere-observability-metrics-alibaba-sentinel` | **Package:** `io.microsphere.metrics.sentinel.constants` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricType.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricType.java)
+> **Source:** [`microsphere-observability-metrics-alibaba-sentinel/src/main/java/io/microsphere/metrics/sentinel/constants/SentinelMetricsConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-alibaba-sentinel/src/main/java/io/microsphere/metrics/sentinel/constants/SentinelMetricsConstants.java)
 
 ## Overview
 
-The enumeration of Metric Type
+The constants for Alibaba Sentinel Metrics
 
 ### Declaration
 
 ```java
-public enum MetricType
+public interface SentinelMetricsConstants
 ```
 
 **Author:** Mercy
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-metrics-prometheus</artifactId>
+    <artifactId>microsphere-observability-metrics-alibaba-sentinel</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
@@ -50,14 +50,12 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.sentinel.MetricType;
+import io.microsphere.metrics.sentinel.constants.SentinelMetricsConstants;
 ```
 
 ## See Also
 
-- `<a href="https://prometheus.io/docs/concepts/metric_types/">Metric Types</a>`
-- `io.prometheus.metrics.model.registry.MetricType`
-- `io.prometheus.client.Collector.Type`
+- `com.alibaba.csp.sentinel.node.DefaultNode`
 
 ---
 

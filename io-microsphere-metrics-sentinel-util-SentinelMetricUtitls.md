@@ -1,8 +1,8 @@
 # SentinelMetricUtitls
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel.util` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-alibaba-sentinel` | **Package:** `io.microsphere.metrics.sentinel.util` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/util/SentinelMetricUtitls.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/util/SentinelMetricUtitls.java)
+> **Source:** [`microsphere-observability-metrics-alibaba-sentinel/src/main/java/io/microsphere/metrics/sentinel/util/SentinelMetricUtitls.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-alibaba-sentinel/src/main/java/io/microsphere/metrics/sentinel/util/SentinelMetricUtitls.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-metrics-prometheus</artifactId>
+    <artifactId>microsphere-observability-metrics-alibaba-sentinel</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.sentinel.util.SentinelMetricUtitls;
+import io.microsphere.metrics.sentinel.util.SentinelMetricUtitls;
 ```
 
 ## API Reference
@@ -104,7 +104,7 @@ MetricNode::getExceptionQps
 /**
 The size of `#METRIC_FAMILIES`
 /
-public static final int METRIC_FAMILY_SIZE = METRIC_FAMILIES.size();
+public static final int METRIC_FAMILIES_SIZE = METRIC_FAMILIES.size();
 
 /**
 Get the `MetricFamily` by index

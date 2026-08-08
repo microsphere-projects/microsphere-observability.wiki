@@ -1,17 +1,17 @@
-# MetricsConstants
+# MetricType
 
-**Type:** `Interface` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel.constants` | **Since:** `1.0.0`
+**Type:** `Enum` | **Module:** `microsphere-observability-metrics-commons` | **Package:** `io.microsphere.metrics.commons` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/constants/MetricsConstants.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/constants/MetricsConstants.java)
+> **Source:** [`microsphere-observability-metrics-commons/src/main/java/io/microsphere/metrics/commons/MetricType.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-commons/src/main/java/io/microsphere/metrics/commons/MetricType.java)
 
 ## Overview
 
-The constants for Metrics
+The enumeration of Metric Type
 
 ### Declaration
 
 ```java
-public interface MetricsConstants
+public enum MetricType
 ```
 
 **Author:** Mercy
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-metrics-prometheus</artifactId>
+    <artifactId>microsphere-observability-metrics-commons</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
@@ -50,12 +50,14 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.sentinel.constants.MetricsConstants;
+import io.microsphere.metrics.commons.MetricType;
 ```
 
 ## See Also
 
-- `DefaultNode`
+- `<a href="https://prometheus.io/docs/concepts/metric_types/">Metric Types</a>`
+- `io.prometheus.metrics.model.registry.MetricType`
+- `io.prometheus.client.Collector.Type`
 
 ---
 

@@ -1,8 +1,8 @@
 # MetricFamily
 
-**Type:** `Class` | **Module:** `microsphere-observability-metrics-prometheus` | **Package:** `io.microsphere.metrics.prometheus.sentinel` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-observability-metrics-commons` | **Package:** `io.microsphere.metrics.commons` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricFamily.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-prometheus/src/main/java/io/microsphere/metrics/prometheus/sentinel/MetricFamily.java)
+> **Source:** [`microsphere-observability-metrics-commons/src/main/java/io/microsphere/metrics/commons/MetricFamily.java`](https://github.com/microsphere-projects/microsphere-observability/blob/main/microsphere-observability-metrics-commons/src/main/java/io/microsphere/metrics/commons/MetricFamily.java)
 
 ## Overview
 
@@ -40,7 +40,7 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-observability-metrics-prometheus</artifactId>
+    <artifactId>microsphere-observability-metrics-commons</artifactId>
     <version>${microsphere-observability.version}</version>
 </dependency>
 ```
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.metrics.prometheus.sentinel.MetricFamily;
+import io.microsphere.metrics.commons.MetricFamily;
 ```
 
 ## API Reference

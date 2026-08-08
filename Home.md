@@ -42,6 +42,23 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 📦 [WebMvcLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebMvcLoggingAutoConfiguration) - Class - Since 1.0.0
 - 📦 [WebServerLoggingAutoConfiguration](io-microsphere-observability-logging-spring-boot-autoconfigure-WebServerLoggingAutoConfiguration) - Class - Since 1.0.0
 
+### microsphere-observability-metrics-alibaba-sentinel
+
+**`io.microsphere.metrics.sentinel.constants`**
+
+- 🔌 [SentinelMetricsConstants](io-microsphere-metrics-sentinel-constants-SentinelMetricsConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.metrics.sentinel.util`**
+
+- 📦 [SentinelMetricUtitls](io-microsphere-metrics-sentinel-util-SentinelMetricUtitls) - Class - Since 1.0.0
+
+### microsphere-observability-metrics-commons
+
+**`io.microsphere.metrics.commons`**
+
+- 📦 [MetricFamily](io-microsphere-metrics-commons-MetricFamily) - Class - Since 1.0.0
+- 🔢 [MetricType](io-microsphere-metrics-commons-MetricType) - Enum - Since 1.0.0
+
 ### microsphere-observability-metrics-micrometer
 
 **`io.microsphere.metrics.micrometer.instrument.binder`**
@@ -83,21 +100,11 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 **`io.microsphere.metrics.prometheus.sentinel`**
 
-- 📦 [MetricFamily](io-microsphere-metrics-prometheus-sentinel-MetricFamily) - Class - Since 1.0.0
-- 🔢 [MetricType](io-microsphere-metrics-prometheus-sentinel-MetricType) - Enum - Since 1.0.0
 - 📦 [SentinelMultiCollector](io-microsphere-metrics-prometheus-sentinel-SentinelMultiCollector) - Class - Since 1.0.0
 
 **`io.microsphere.metrics.prometheus.sentinel.client`**
 
 - 📦 [SentinelCollector](io-microsphere-metrics-prometheus-sentinel-client-SentinelCollector) - Class - Since 1.0.0
-
-**`io.microsphere.metrics.prometheus.sentinel.constants`**
-
-- 🔌 [MetricsConstants](io-microsphere-metrics-prometheus-sentinel-constants-MetricsConstants) - Interface - Since 1.0.0
-
-**`io.microsphere.metrics.prometheus.sentinel.util`**
-
-- 📦 [SentinelMetricUtitls](io-microsphere-metrics-prometheus-sentinel-util-SentinelMetricUtitls) - Class - Since 1.0.0
 
 ### microsphere-observability-metrics-spring-boot
 
