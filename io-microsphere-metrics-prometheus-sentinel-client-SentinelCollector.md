@@ -59,6 +59,7 @@ import io.microsphere.metrics.prometheus.sentinel.client.SentinelCollector;
 
 | Method | Description |
 |--------|-------------|
+| `commonLabel` |  |
 | `collect` |  |
 
 ## See Also
