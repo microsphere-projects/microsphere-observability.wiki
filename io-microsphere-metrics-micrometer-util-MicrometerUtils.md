@@ -59,10 +59,34 @@ import io.microsphere.metrics.micrometer.util.MicrometerUtils;
 
 | Method | Description |
 |--------|-------------|
-| `async` | Execute the task asynchronously |
+| `async` | The property name of scheduled executor core size: "microsphere.metrics.micrometer.scheduled-executor.core-size" |
 | `getScheduledExecutor` | Get the instance of `ScheduledExecutorService` |
 
 ### Method Details
+
+#### `async`
+
+```java
+public static void async(Runnable task)
+```
+
+The property name of scheduled executor core size: "microsphere.metrics.micrometer.scheduled-executor.core-size"
+/
+public static final String MICROETER_SCHEDULED_EXECUTOR_SIZE_PROPERTY_NAME = "microsphere.metrics.micrometer.scheduled-executor.core-size";
+
+/**
+The default property value of scheduled executor core size: "1"
+/
+public static final String DEFAULT_SCHEDULED_EXECUTOR_SIZE_PROPERTY_VALUE = "1";
+
+/**
+The default scheduled executor core size of Micrometer : 1
+/
+public static final int DEFAULT_SCHEDULED_EXECUTOR_SIZE = parseInt(DEFAULT_SCHEDULED_EXECUTOR_SIZE_PROPERTY_VALUE);
+
+/**
+The scheduled executor core size of Micrometer
+/
 
 #### `getScheduledExecutor`
 
