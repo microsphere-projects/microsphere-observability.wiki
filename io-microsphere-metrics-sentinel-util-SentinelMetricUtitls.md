@@ -62,6 +62,8 @@ import io.microsphere.metrics.sentinel.util.SentinelMetricUtitls;
 | `getMetricFamily` | The required labels of the Metrics Family |
 | `buildMetricName` | Build the metric name of the given `MetricFamily` |
 | `buildMetricName` | Build the metric name of the given name and unit |
+| `getRequiredLabelValue` | Get the `Map` of `MetricNode` by time interval |
+| `getMetricValue` | Get the metric value of the given `MetricNode` by index |
 
 ### Method Details
 
@@ -73,7 +75,7 @@ public static MetricFamily getMetricFamily(int index)
 
 The required labels of the Metrics Family
 /
-public static final Set REQUIRED_LABEL_NAMES = LABEL_NAME_TO_VALUE_FUNCTION_MAP.keySet();
+public static final Set REQUIRED_LABEL_NAMES = REQUIRED_LABEL_NAME_TO_VALUE_FUNCTION_MAP.keySet();
 
 /**
 The `MetricFamily` list of Alibaba Sentinel Metrics
@@ -102,6 +104,11 @@ MetricNode::getExceptionQps
 );
 
 /**
+The size of `#REQUIRED_LABEL_NAMES`
+/
+public static final int REQUIRED_LABEL_NAMES_SIZE = REQUIRED_LABEL_NAMES.size();
+
+/**
 The size of `#METRIC_FAMILIES`
 /
 public static final int METRIC_FAMILIES_SIZE = METRIC_FAMILIES.size();
@@ -116,6 +123,22 @@ public static String buildMetricName(MetricFamily metricFamily)
 ```
 
 Build the metric name of the given `MetricFamily`
+
+#### `getRequiredLabelValue`
+
+```java
+public static String getRequiredLabelValue(String labelName, String context, MetricNode metricNode)
+```
+
+Get the `Map` of `MetricNode` by time interval
+
+#### `getMetricValue`
+
+```java
+public static double getMetricValue(MetricNode metricNode, int index)
+```
+
+Get the metric value of the given `MetricNode` by index
 
 ## See Also
 
