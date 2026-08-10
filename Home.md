@@ -17,6 +17,10 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 
 - 📦 [DynamicLayout](io-microsphere-observability-logging-log4j2-DynamicLayout) - Class - Since 1.0.0
 
+**`io.microsphere.observability.logging.util`**
+
+- 📦 [LoggerUtils](io-microsphere-observability-logging-util-LoggerUtils) - Class - Since 1.0.0
+
 ### microsphere-observability-logging-spring-boot
 
 **`io.microsphere.observability.logging.log4j2.spring.boot`**
