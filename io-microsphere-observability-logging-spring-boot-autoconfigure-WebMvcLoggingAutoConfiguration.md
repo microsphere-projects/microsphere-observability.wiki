@@ -66,6 +66,7 @@ import io.microsphere.observability.logging.spring.boot.autoconfigure.WebMvcLogg
 - `org.springframework.web.servlet.FrameworkServlet`
 - `org.springframework.web.servlet.DispatcherServlet`
 - `org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration`
+- `org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration`
 
 ---
 
