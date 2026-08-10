@@ -62,6 +62,7 @@ import io.microsphere.metrics.micrometer.instrument.binder.system.util.SystemUti
 | `getCGroupDirectoryPath` | Get the CGroup Directory Path |
 | `getNetworkStatsFilePath` | Get the Network Stats File Path |
 | `getMetricsCollectionInterval` | Get the Metrics Collection Interval(unit : millisecond) |
+| `readLines` | Read the lines of file |
 
 ### Method Details
 
