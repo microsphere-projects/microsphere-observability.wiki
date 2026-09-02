@@ -3,7 +3,6 @@
 **observability-logging**
 
 - [DynamicLayout](io-microsphere-observability-logging-log4j2-DynamicLayout)
-- [LoggerUtils](io-microsphere-observability-logging-util-LoggerUtils)
 
 **observability-logging-spring-boot**
 
