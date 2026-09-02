@@ -126,6 +126,12 @@ Welcome to the **Microsphere Observability** wiki! This documentation is auto-ge
 - 🏷️ [ConditionalOnPlatformMXBeanAvailable](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-ConditionalOnPlatformMXBeanAvailable) - Annotation - Since 1.0.0
 - 📦 [PlatformMXBeanCondition](io-microsphere-metrics-micrometer-spring-boot-actuate-condition-PlatformMXBeanCondition) - Class - Since 1.0.0
 
+### microsphere-observability-metrics-spring-cloud
+
+**`io.microsphere.metrics.micrometer.spring.cloud.actuate.autoconfigure`**
+
+- 📦 [ServiceRegistrationMetricsAutoConfiguration](io-microsphere-metrics-micrometer-spring-cloud-actuate-autoconfigure-ServiceRegistrationMetricsAutoConfiguration) - Class
+
 ## Quick Links
 
 - [Getting Started](https://github.com/microsphere-projects/microsphere-observability#getting-started)
