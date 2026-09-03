@@ -58,6 +58,7 @@ import io.microsphere.metrics.micrometer.spring.cloud.actuate.autoconfigure.Serv
 | Method | Description |
 |--------|-------------|
 | `commonMeterRegistryCustomizer` |  |
+| `sentinelMultiCollectorBeanPostProcessor` |  |
 
 ---
 
