@@ -57,6 +57,7 @@ import io.microsphere.metrics.micrometer.spring.boot.actuate.condition.Condition
 
 - `ConditionalOnEnabledMetricsExport`
 - `PrometheusMetricsExportAutoConfiguration`
+- `io.micrometer.prometheusmetrics.PrometheusMeterRegistry`
 
 ---
 
