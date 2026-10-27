@@ -29,6 +29,54 @@ This component is tested and compatible with the following Java versions:
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
 
+## Examples
+
+### Method Examples
+
+#### `commonMeterRegistryCustomizer`
+
+```java
+String tagKey = ServiceRegistrationMetricsAutoConfiguration.INSTANCE_TAG_KEY;
+// Result: "instance"
+
+// Metrics will include:
+// http_requests_total{instance="localhost:8080", ...}
+```
+
+```java
+// When Spring Cloud service registration is available:
+// Registration.getHost() -> "192.168.1.100"
+// server.port -> 8080
+// instance = "192.168.1.100:8080"
+
+// When not available:
+// instance remains null
+```
+
+```java
+MeterRegistryCustomizer customizer = commonMeterRegistryCustomizer();
+customizer.customize(registry);
+
+// Result: All meters will have tag: instance=localhost:8080
+Gauge gauge = Gauge.builder("memory.used")
+    .register(registry);
+// Effectively registered as: memory_used{instance="localhost:8080"}
+```
+
+#### `sentinelMultiCollectorBeanPostProcessor`
+
+```java
+SentinelMultiCollector collector = new SentinelMultiCollector(60000);
+// Before post-processing:
+// - No instance label
+
+// After post-processing via processBeforeInitialization():
+// - Collector has commonLabel("instance", "192.168.1.100:8080")
+
+// Collected metrics will include:
+// sentinel_rt{instance="192.168.1.100:8080", resource="login"} 45.2
+```
+
 ## Usage
 
 ### Maven Dependency
@@ -57,8 +105,68 @@ import io.microsphere.metrics.micrometer.spring.cloud.actuate.autoconfigure.Serv
 
 | Method | Description |
 |--------|-------------|
-| `commonMeterRegistryCustomizer` |  |
-| `sentinelMultiCollectorBeanPostProcessor` |  |
+| `commonMeterRegistryCustomizer` | The constant key for instance tag used in metric common tags. |
+| `sentinelMultiCollectorBeanPostProcessor` | Internal configuration class for Prometheus-specific setup. |
+
+### Method Details
+
+#### `commonMeterRegistryCustomizer`
+
+```java
+public MeterRegistryCustomizer commonMeterRegistryCustomizer()
+```
+
+The constant key for instance tag used in metric common tags.
+
+
+
+This tag value is the host:port combination of the service instance.
+All metrics will include this tag for proper identification in distributed systems.
+
+### Example Usage
+<pre>`String tagKey = ServiceRegistrationMetricsAutoConfiguration.INSTANCE_TAG_KEY;
+// Result: "instance"
+
+// Metrics will include:
+// http_requests_total{instance="localhost:8080", ...`
+}</pre>
+/
+public static final String INSTANCE_TAG_KEY = "instance";
+
+private static String instance;
+
+/**
+Constructs a new `ServiceRegistrationMetricsAutoConfiguration` instance.
+
+
+
+This constructor retrieves the service registration information from Spring Cloud
+and extracts the host:port combination to use as a common tag for all metrics.
+
+### Example Behavior
+<pre>`// When Spring Cloud service registration is available:
+// Registration.getHost() -> "192.168.1.100"
+// server.port -> 8080
+// instance = "192.168.1.100:8080"
+
+// When not available:
+// instance remains null
+`</pre>
+
+#### `sentinelMultiCollectorBeanPostProcessor`
+
+```java
+public BeanPostProcessor sentinelMultiCollectorBeanPostProcessor()
+```
+
+Internal configuration class for Prometheus-specific setup.
+
+
+
+Activated only when Prometheus metrics export is enabled. Adds Sentinel collector
+bean post-processing to inject instance labels.
+
+/
 
 ---
 

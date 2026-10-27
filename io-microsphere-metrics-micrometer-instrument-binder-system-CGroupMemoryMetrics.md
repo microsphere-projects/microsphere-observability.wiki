@@ -6,7 +6,39 @@
 
 ## Overview
 
-CGroup Memory Metrics
+CGroup Memory Metrics binder for Micrometer.
+
+
+
+This class collects and exposes memory metrics from Linux CGroup (Control Groups) v1 filesystem.
+It reads memory usage statistics from `/sys/fs/cgroup/memory/` directory and exposes them
+as Prometheus-compatible metrics.
+
+
+
+
+Supported metrics include:
+
+
+  - `cgroup_memory_usage_in_bytes` - Current memory usage
+  - `cgroup_memory_max_usage_in_bytes` - Maximum memory usage observed
+  - `cgroup_memory_memsw_usage_in_bytes` - Memory + swap usage
+  - `cgroup_memory_limit_in_bytes` - Memory limit
+  - `cgroup_memory_stat_cache`, `cgroup_memory_stat_rss`, etc. - Detailed memory stats
+
+### Example Usage
+<pre>`// Create with default CGroup path
+CGroupMemoryMetrics metrics = new CGroupMemoryMetrics();
+metrics.bindTo(meterRegistry);
+
+// Or customize path
+Path customPath = Paths.get("/custom/cgroup/path");
+CGroupMemoryMetrics metrics2 = new CGroupMemoryMetrics(customPath);
+`</pre>
+### Example Configuration
+<pre>`// application.properties
+system.cgroup.dir=/sys/fs/cgroup
+`</pre>
 
 ### Declaration
 
@@ -30,6 +62,27 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
+
+## Examples
+
+### Example 1
+
+```java
+// Create with default CGroup path
+CGroupMemoryMetrics metrics = new CGroupMemoryMetrics();
+metrics.bindTo(meterRegistry);
+
+// Or customize path
+Path customPath = Paths.get("/custom/cgroup/path");
+CGroupMemoryMetrics metrics2 = new CGroupMemoryMetrics(customPath);
+```
+
+### Example 2
+
+```java
+// application.properties
+system.cgroup.dir=/sys/fs/cgroup
+```
 
 ## Usage
 
@@ -55,7 +108,7 @@ import io.microsphere.metrics.micrometer.instrument.binder.system.CGroupMemoryMe
 
 ## See Also
 
-- `<a href="https://www.kernel.org/doc/Documentation/cgroup-v1/memory.txt">https://www.kernel.org/doc/Documentation/cgroup-v1/memory.txt</a>`
+- `<a href="https://www.kernel.org/doc/Documentation/cgroup-v1/memory.txt">CGroup Memory Documentation</a>`
 - `JvmMemoryMetrics`
 
 ---
